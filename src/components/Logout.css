@@ -1,0 +1,8 @@
+#logout{
+    background-color: rgb(86, 220, 86);
+    border: 0px rgb(86, 220, 86) solid ;
+    height: 30px;
+    width: 80px;
+    color: white;
+    border-radius: 10%;
+}

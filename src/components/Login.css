@@ -1,0 +1,24 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+}
+.Login-Form{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: #fff;
+    width: 300px;
+    height: 180px;
+    padding: 10px;
+    border-radius: 5%;
+    
+}
+
+#login{
+    background-color: rgb(86, 220, 86);
+    border: 0px rgb(86, 220, 86) solid ;
+    height: 30px;
+    width: 80px;
+    color: white;
+    border-radius: 10%;
+}

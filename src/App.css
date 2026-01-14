@@ -1,0 +1,8 @@
+Body{
+  display: flex;
+  flex-wrap: wrap;
+  height: 100vh;
+  justify-content: center;
+  align-content: center;
+  background-color: #cdc9c9;
+}
